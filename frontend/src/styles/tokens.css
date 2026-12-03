@@ -1,0 +1,108 @@
+/*
+ * Design system: "Soft UI Evolution" (ui-ux-pro-max), calendar blue + event green.
+ * All colours are semantic tokens; components never use raw hex values.
+ * Light is the default; dark comes from the OS or the user's choice
+ * (html[data-theme], set before first paint by index.html).
+ */
+@import "@fontsource-variable/inter";
+
+:root {
+  /* Type */
+  /* Inter: the standard UI typeface (Linear, GitHub, Vercel). Bundled, no Google Fonts request. */
+  --font-sans: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+
+  /* Spacing (4px grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Shape & motion */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --duration: 180ms;
+
+  /* Layout */
+  --chat-width: 768px;
+  --topbar-height: 64px;
+
+  /* Light theme (default) */
+  --bg: #f8fafc;
+  --bg-elevated: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;
+  --surface-hover: #f1f5f9;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --text-subtle: #64748b;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --on-primary: #ffffff;
+  --primary-soft: #eff6ff;
+  --primary-soft-text: #1e40af;
+  --accent-text: #2563eb; /* blue used as text/icon colour on the background */
+  --success: #059669;
+  --success-soft: #ecfdf5;
+  --danger: #dc2626;
+  --danger-soft: #fef2f2;
+  --danger-text: #991b1b;
+  --ring: rgba(37, 99, 235, 0.45);
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.06);
+  --shadow-lg: 0 2px 4px rgba(15, 23, 42, 0.04), 0 12px 32px rgba(15, 23, 42, 0.1);
+  --brand-gradient: linear-gradient(135deg, #2563eb 0%, #4f46e5 55%, #059669 130%);
+  --hero-bg: radial-gradient(1200px 600px at 0% 0%, #dbeafe 0%, transparent 60%),
+    radial-gradient(900px 500px at 100% 100%, #d1fae5 0%, transparent 55%), #f8fafc;
+
+  color-scheme: light;
+}
+
+html[data-theme="dark"] {
+  --bg: #0b1120;
+  --bg-elevated: #0f172a;
+  --surface: #111827;
+  --surface-2: #1e293b;
+  --surface-hover: #1e293b;
+  --text: #f1f5f9;
+  --text-muted: #cbd5e1;
+  --text-subtle: #94a3b8;
+  --border: #1e293b;
+  --border-strong: #334155;
+  --primary: #2563eb; /* white text on it: 5.2:1 */
+  --primary-hover: #1d4ed8;
+  --on-primary: #ffffff;
+  --primary-soft: rgba(59, 130, 246, 0.14);
+  --primary-soft-text: #bfdbfe;
+  --accent-text: #60a5fa; /* on the dark background: 7:1 */
+  --success: #34d399;
+  --success-soft: rgba(52, 211, 153, 0.12);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.12);
+  --danger-text: #fecaca;
+  --ring: rgba(96, 165, 250, 0.55);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 2px 4px rgba(0, 0, 0, 0.3), 0 16px 40px rgba(0, 0, 0, 0.45);
+  --hero-bg: radial-gradient(1200px 600px at 0% 0%, rgba(37, 99, 235, 0.22) 0%, transparent 60%),
+    radial-gradient(900px 500px at 100% 100%, rgba(5, 150, 105, 0.16) 0%, transparent 55%), #0b1120;
+
+  color-scheme: dark;
+}
